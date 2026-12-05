@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inspector del árbol DOM</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dom-inspector.css">
+
+</head>
+
+<body class="pagina-dom">
+
+    <header class="encabezado">
+
+        <p class="etiqueta">
+            INGENIERÍA EN SISTEMAS COMPUTACIONALES · GRÁFICACIÓN
+        </p>
+
+        <h1>Inspector del árbol DOM</h1>
+
+        <p>
+            Visualización de la estructura HTML de la galería y
+            jerarquía de elementos que conforman el sitio web.
+        </p>
+
+    </header>
+
+    <nav class="menu-superior">
+
+        <a href="index.html">
+            Volver a la galería
+        </a>
+
+    </nav>
+
+    <main>
+
+        <section class="dom-panel">
+
+            <div>
+                <h2>Diagrama jerárquico de nodos</h2>
+                <p id="estado">Cargando estructura del documento...</p>
+            </div>
+
+            <div class="dom-controles">
+                <button id="zoom-menos" type="button" aria-label="Alejar">−</button>
+                <span id="zoom-valor">100%</span>
+                <button id="zoom-mas" type="button" aria-label="Acercar">+</button>
+                <button id="zoom-ajustar" type="button">Ajustar</button>
+                <button id="zoom-reset" type="button">100%</button>
+            </div>
+
+        </section>
+
+        <div id="arbol" class="arbol-viewport"></div>
+
+    </main>
+
+    <footer>
+
+        Proyecto escolar de Gráficación · HTML · CSS · JavaScript · DOM
+
+    </footer>
+
+    <script src="js/dom.js"></script>
+
+</body>
+</html>

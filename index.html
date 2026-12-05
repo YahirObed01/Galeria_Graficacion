@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi galería de gráficación</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <p class="etiqueta">
+            INGENIERÍA EN SISTEMAS COMPUTACIONALES · GRÁFICACIÓN
+        </p>
+
+        <h1>Mi galería de dibujos y animaciones</h1>
+
+        <p>
+            Portafolio académico desarrollado con HTML, CSS,
+            JavaScript y p5.js.
+        </p>
+
+    </header>
+
+    <nav class="menu-superior">
+
+        <a href="#visor">
+            Dibujos
+        </a>
+
+        <a href="#visor">
+            Animaciones
+        </a>
+
+        <a href="dom-inspector.html">
+            Ver árbol DOM
+        </a>
+
+    </nav>
+
+    <main>
+
+        <section class="visor-principal" id="visor">
+
+            <aside class="menu-lateral">
+
+                <h3>Dibujos</h3>
+
+                <button onclick="mostrarProyecto('rana')">
+                    Rana
+                </button>
+
+                <button onclick="mostrarProyecto('conejo')">
+                    Dientes de conejo
+                </button>
+
+                <button onclick="mostrarProyecto('cena')">
+                    ¿Qué hay de cena?
+                </button>
+
+                <button onclick="mostrarProyecto('dia-nevado')">
+                    Día nevado soleado
+                </button>
+
+                <button onclick="mostrarProyecto('muneco')">
+                    Muñeco de nieve
+                </button>
+
+                <hr>
+
+                <h3>Animaciones</h3>
+
+                <button onclick="mostrarProyecto('sol')">
+                    Sol que explota
+                </button>
+
+                <button onclick="mostrarProyecto('nubes')">
+                    Nubes que se separan
+                </button>
+
+                <button onclick="mostrarProyecto('estrella')">
+                    Estrella fugaz
+                </button>
+
+                <hr>
+
+                <h3>DOM</h3>
+
+                <a class="boton-dom" href="dom-inspector.html">
+                    Abrir árbol DOM
+                </a>
+
+            </aside>
+
+            <section class="contenedor-visor">
+
+                <div class="cabecera-visor">
+
+                    <div>
+
+                        <p class="etiqueta">
+                            VISUALIZACIÓN
+                        </p>
+
+                        <h2 id="titulo-proyecto">
+                            Rana
+                        </h2>
+
+                    </div>
+
+                    <span class="estado"></span>
+
+                </div>
+
+                <div id="lienzo"></div>
+
+            </section>
+
+        </section>
+
+        <section class="informacion">
+
+            <h2>Información del proyecto</h2>
+
+            <div class="info-card">
+
+                <h3 id="info-nombre">
+                    Rana
+                </h3>
+
+                <p id="info-descripcion">
+
+                    Selecciona un proyecto para visualizar su información.
+
+                </p>
+
+                <div class="info-extra">
+
+                    <div>
+
+                        <h4>Categoría</h4>
+
+                        <p id="info-categoria">
+                            Dibujo
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h4>Conceptos</h4>
+
+                        <p id="info-conceptos">
+                            p5.js
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="teoria">
+
+            <div class="teoria-titulo">
+
+                <p class="etiqueta">
+                    APARTADO INFORMATIVO
+                </p>
+
+                <h2>
+                    Fundamentos de Canvas y p5.js
+                </h2>
+
+            </div>
+
+            <div class="teoria-grid">
+
+                <article class="bloque-teoria">
+
+                    <h3>
+                        ¿Qué es Canvas?
+                    </h3>
+
+                    <p>
+                        La etiqueta canvas permite crear un área de dibujo dentro de una página web mediante JavaScript.
+                    </p>
+
+                    <p>
+                        Sobre esta superficie pueden dibujarse figuras,
+                        animaciones e interfaces gráficas.
+                    </p>
+
+                </article>
+
+                <article class="bloque-teoria">
+
+                    <h3>
+                        Fundamentos de p5.js
+                    </h3>
+
+                    <p>
+                        p5.js facilita la creación de dibujos
+                        y animaciones interactivas.
+                    </p>
+
+                    <ul>
+
+                        <li>createCanvas()</li>
+                        <li>background()</li>
+                        <li>fill()</li>
+                        <li>ellipse()</li>
+                        <li>rect()</li>
+                        <li>line()</li>
+                        <li>setup()</li>
+                        <li>draw()</li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Proyecto escolar de Gráficación · HTML · CSS · JavaScript · p5.js
+    </footer>
+
+    <script src="js/information.js"></script>
+
+    <script src="js/draws.js"></script>
+
+    <script src="js/animations.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
