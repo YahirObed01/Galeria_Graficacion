@@ -1,0 +1,418 @@
+:root {
+    --fondo: #f4f6f8;
+    --texto: #202b35;
+    --texto-suave: #5f6c77;
+
+    --primario: #24495a;
+    --primario-hover: #193947;
+
+    --secundario: #6f9eaa;
+
+    --borde: #dce3e8;
+
+    --blanco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--fondo);
+    color: var(--texto);
+
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+.encabezado {
+    background: #203d4a;
+    color: white;
+
+    padding: 60px 8%;
+}
+
+.encabezado h1 {
+    margin: 10px 0;
+
+    font-size: clamp(2.3rem, 5vw, 3.8rem);
+}
+
+.encabezado p:last-child {
+    max-width: 700px;
+}
+
+.etiqueta {
+    font-size: 0.78rem;
+    letter-spacing: .15em;
+    font-weight: bold;
+
+    color: #9ec5cf;
+}
+
+/* ========================= */
+/* MENU SUPERIOR */
+/* ========================= */
+
+.menu-superior {
+    position: sticky;
+
+    top: 0;
+    z-index: 100;
+
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 15px;
+
+    background: white;
+
+    border-bottom: 1px solid var(--borde);
+}
+
+.menu-superior a {
+    color: var(--texto);
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    padding: 10px 16px;
+
+    border-radius: 8px;
+
+    transition: .2s;
+}
+
+.menu-superior a:hover {
+    background: #edf4f6;
+    color: var(--primario);
+}
+
+/* ========================= */
+/* CONTENIDO */
+/* ========================= */
+
+main {
+    width: min(1300px, 92%);
+    margin: 40px auto;
+}
+
+/* ========================= */
+/* VISOR */
+/* ========================= */
+
+.visor-principal {
+    display: grid;
+
+    grid-template-columns: 260px 1fr;
+
+    gap: 25px;
+
+    margin-bottom: 40px;
+}
+
+/* ========================= */
+/* MENÚ LATERAL */
+/* ========================= */
+
+.menu-lateral {
+    background: white;
+
+    border: 1px solid var(--borde);
+
+    border-radius: 16px;
+
+    padding: 24px;
+
+    height: fit-content;
+
+    position: sticky;
+    top: 90px;
+}
+
+.menu-lateral h3 {
+    margin-bottom: 12px;
+
+    color: var(--primario);
+}
+
+.menu-lateral button,
+.boton-dom {
+    display: block;
+
+    width: 100%;
+
+    text-align: left;
+
+    padding: 10px 14px;
+
+    margin-bottom: 8px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #edf2f5;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.menu-lateral button:hover,
+.boton-dom:hover {
+    background: var(--primario);
+    color: white;
+}
+
+.boton-dom {
+    text-decoration: none;
+    color: inherit;
+}
+
+.menu-lateral hr {
+    margin: 18px 0;
+
+    border: none;
+
+    border-top: 1px solid var(--borde);
+}
+
+/* ========================= */
+/* PANEL PRINCIPAL */
+/* ========================= */
+
+.contenedor-visor {
+    background: white;
+
+    border: 1px solid var(--borde);
+
+    border-radius: 20px;
+
+    padding: 25px;
+}
+
+.cabecera-visor {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.cabecera-visor h2 {
+    margin-top: 5px;
+}
+
+.estado {
+    width: 12px;
+    height: 12px;
+
+    background: #58ba8c;
+
+    border-radius: 50%;
+}
+
+/* ========================= */
+/* CANVAS */
+/* ========================= */
+
+#lienzo {
+    min-height: 500px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid var(--borde);
+
+    border-radius: 12px;
+
+    background: #f8fafb;
+
+    overflow: hidden;
+}
+
+#lienzo canvas {
+    display: block;
+}
+
+/* ========================= */
+/* INFORMACIÓN */
+/* ========================= */
+
+.informacion {
+    margin-bottom: 60px;
+}
+
+.informacion h2 {
+    margin-bottom: 20px;
+
+    color: var(--primario);
+}
+
+.info-card {
+    background: white;
+
+    border: 1px solid var(--borde);
+
+    border-radius: 18px;
+
+    padding: 30px;
+}
+
+.info-card h3 {
+    font-size: 1.8rem;
+
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    color: var(--texto-suave);
+}
+
+.info-extra {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+    margin-top: 25px;
+}
+
+.info-extra h4 {
+    margin-bottom: 6px;
+
+    color: var(--primario);
+}
+
+/* ========================= */
+/* TEORÍA */
+/* ========================= */
+
+.teoria {
+    margin-bottom: 80px;
+}
+
+.teoria-titulo {
+    margin-bottom: 25px;
+}
+
+.teoria-titulo h2 {
+    margin-top: 8px;
+}
+
+.teoria-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.bloque-teoria {
+    background: white;
+
+    border: 1px solid var(--borde);
+
+    border-radius: 18px;
+
+    padding: 25px;
+}
+
+.bloque-teoria h3 {
+    margin-bottom: 15px;
+}
+
+.bloque-teoria p,
+.bloque-teoria li {
+    color: var(--texto-suave);
+}
+
+.bloque-teoria ul {
+    padding-left: 20px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer {
+    background: #203d4a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 1000px) {
+
+    .visor-principal {
+
+        grid-template-columns: 1fr;
+    }
+
+    .menu-lateral {
+
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .info-extra,
+    .teoria-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    #lienzo {
+
+        min-height: 420px;
+    }
+
+    .menu-superior {
+
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .encabezado {
+
+        padding: 40px 7%;
+    }
+
+    .encabezado h1 {
+
+        font-size: 2rem;
+    }
+
+    #lienzo {
+
+        min-height: 350px;
+    }
+}
