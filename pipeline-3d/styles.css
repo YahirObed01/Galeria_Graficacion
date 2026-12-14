@@ -1,0 +1,109 @@
+/* Configuración general del lienzo y página (Paleta Esmeralda / Ámbar) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #090d16;
+    color: #f8fafc;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0;
+    padding: 20px;
+    gap: 20px;
+}
+
+#canvas-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+canvas {
+    background-color: #111827;
+    border: 2px solid #10b981;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.2);
+}
+
+/* Panel de control flotante */
+.panel {
+    background-color: #111827;
+    padding: 20px;
+    border-radius: 12px;
+    width: 330px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    border: 1px solid #1f2937;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+h2 {
+    margin-top: 0;
+    color: #10b981;
+    font-size: 1.2rem;
+}
+
+h3 {
+    color: #f1f5f9;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    border-bottom: 1px solid #1f2937;
+    padding-bottom: 4px;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+label {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    display: flex;
+    justify-content: space-between;
+}
+
+input[type=range] {
+    width: 100%;
+    margin-top: 4px;
+    accent-color: #10b981;
+}
+
+select {
+    margin-top: 5px;
+    padding: 7px 10px;
+    background-color: #1f2937;
+    color: #f8fafc;
+    border: 1px solid #10b981;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+button {
+    margin-top: 4px;
+    padding: 9px 12px;
+    background-color: #10b981;
+    color: #064e3b;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #34d399;
+}
+
+button.activo {
+    background-color: #f59e0b;
+    color: #451a03;
+}
+
+.val {
+    color: #34d399;
+    font-weight: bold;
+}
