@@ -2,7 +2,7 @@
 
 Proyecto escolar sencillo para la materia de Gráficación. Usa HTML, CSS, JavaScript y la librería p5.js.
 
-## Archivos
+## Los Archivos
 
 - `index.html`: estructura de la página, menú, proyectos y explicación teórica.
 - `styles.css`: colores, distribución y diseño adaptable a celulares.
